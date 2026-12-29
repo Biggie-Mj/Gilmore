@@ -1,4 +1,4 @@
-# Les Glorieuses Galeries de Gilmore — v0.3
+# Les Glorieuses Galeries de Gilmore — v0.4.0
 Catalogue local français, objets évolutifs, générateur de butin pondéré, registre et export joueur PNG/PDF.
 
 ## Version artistique
@@ -11,3 +11,6 @@ Servir ce dossier sur HTTPS (ou localhost). Sur Safari iOS/iPadOS utiliser Parta
 Le dépôt public contient uniquement les objets fictifs de démonstration et les illustrations génériques originales. Importer localement le JSON privé `Gilmore-Butin.json` pour accéder au catalogue personnel. Ne jamais déposer les descriptions des ouvrages dans ce dépôt public.
 
 Les objets évolutifs sont toujours exclus du générateur. L'export joueur ne révèle les propriétés que si un texte joueur est renseigné et activé.
+
+## V0.4.0 — encadrements et icônes
+Neuf encadrements rectangulaires de rareté, de l’acier sobre aux filigranes d’or et aux reliquaires pourpres. Symboles originaux dessinés pour les actions, catégories et la navigation. Encadrements harmonisés avec les exports PNG/PDF. Le stockage IndexedDB et les règles de butin restent inchangés.
