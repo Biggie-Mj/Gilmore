@@ -1,6 +1,10 @@
-# Les Glorieuses Galeries de Gilmore — v1.0.0
+# Les Glorieuses Galeries de Gilmore — v1.0.1
 
 Catalogue privé d’objets magiques, générateur de butin pondéré D&D 5e, registre des groupes et atelier d’export JPEG/PDF.
+
+## Version 1.0.1
+
+- Recadrage tactile : glissement à un doigt, pincement à deux doigts, aperçu en direct sous le cadre de rareté de la variante active. L’image est enregistrée sans le cadre, qui reste dynamique.
 
 ## Version 1.0.0
 
