@@ -1,8 +1,13 @@
-# Les Glorieuses Galeries de Gilmore — v0.2
-Application locale de gestion des objets magiques, catalogue filtrable, Vestiges, générateur de butin pondéré, journal et export joueur PNG/PDF. Interface française, adaptée aux tablettes.
+# Les Glorieuses Galeries de Gilmore — v0.3
+Catalogue local français, objets évolutifs, générateur de butin pondéré, registre et export joueur PNG/PDF.
+
+## Version artistique
+L'échoppe des frères Gilmore, catalogue sur parchemin et rayonnages en bois, 22 coffres thématiques, coffre classique, sanctuaire des Vestiges, illustrations génériques d'objets modifiables. Les catégories imprécises utilisent une illustration d'objet enveloppé, volontairement neutre.
+L'interface desktop/iPad paysage organise les filtres et résultats côte à côte ; sur iPhone une navigation inférieure et des panneaux empilés préservent les cibles tactiles et la lecture.
+
+## Installation et confidentialité
+Servir ce dossier sur HTTPS (ou localhost). Sur Safari iOS/iPadOS utiliser Partager > Sur l'écran d'accueil. Après premier chargement, le service worker met en cache les ressources publiques. Les données importées, les modifications et les images personnalisées sont conservées dans IndexedDB sur cet appareil. Sauvegarder régulièrement en JSON avant de changer d'appareil.
 
 Le dépôt public contient uniquement les objets fictifs de démonstration et les illustrations génériques originales. Importer localement le JSON privé `Gilmore-Butin.json` pour accéder au catalogue personnel. Ne jamais déposer les descriptions des ouvrages dans ce dépôt public.
 
-Servir ce dossier sur HTTPS (ou localhost) pour installer la PWA. Les données importées, les modifications et les images personnalisées sont conservées dans IndexedDB sur cet appareil. Utiliser régulièrement la sauvegarde JSON et vérifier son contenu avant de changer d'appareil. Les objets évolutifs sont toujours exclus du générateur. L'export joueur ne révèle les propriétés que si un texte joueur est renseigné et activé.
-
-Les illustrations par type sont génériques et remplaçables. Pas de synchronisation serveur ; le service worker met en cache les ressources publiques.
+Les objets évolutifs sont toujours exclus du générateur. L'export joueur ne révèle les propriétés que si un texte joueur est renseigné et activé.
