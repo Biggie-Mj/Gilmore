@@ -1,4 +1,4 @@
-# Les Glorieuses Galeries de Gilmore — v0.5.0
+# Les Glorieuses Galeries de Gilmore — v0.6.0
 Catalogue local français, objets évolutifs, générateur de butin pondéré, registre et export joueur PNG/PDF.
 
 ## Version artistique
@@ -17,3 +17,6 @@ Neuf encadrements rectangulaires de rareté, de l’acier sobre aux filigranes d
 
 ## V0.5.0 — Galerie peinte
 Neuf cadres carrés peints (PNG avec alpha), 45 pictogrammes PNG originaux, nouvel emblème PWA, huit décors de salles et quatre textures de papier. Les thèmes de butin illustrés restent actifs. Les mêmes cadres carrés sont utilisés dans les exports PNG/PDF. Stockage local et catalogue privé inchangés.
+
+## V0.6.0 — objets de cristal
+Neuf cadres carrés fins peints, 80 illustrations de cristal spectral sur fond transparent (teinte calculée selon la rareté), rayonnages en bois et velours, cadrage mobile des deux frères. Fiches exportées avec vignette haute à droite et texte du catalogue visible par défaut, masquable indépendamment. Les notes personnelles du MJ restent privées.
