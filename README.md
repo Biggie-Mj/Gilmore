@@ -1,22 +1,20 @@
-# Les Glorieuses Galeries de Gilmore — v0.6.0
-Catalogue local français, objets évolutifs, générateur de butin pondéré, registre et export joueur PNG/PDF.
+# Les Glorieuses Galeries de Gilmore — v1.0.0
 
-## Version artistique
-L'échoppe des frères Gilmore, catalogue sur parchemin et rayonnages en bois, 22 coffres thématiques, coffre classique, sanctuaire des Vestiges, illustrations génériques d'objets modifiables. Les catégories imprécises utilisent une illustration d'objet enveloppé, volontairement neutre.
-L'interface desktop/iPad paysage organise les filtres et résultats côte à côte ; sur iPhone une navigation inférieure et des panneaux empilés préservent les cibles tactiles et la lecture.
+Catalogue privé d’objets magiques, générateur de butin pondéré D&D 5e, registre des groupes et atelier d’export JPEG/PDF.
+
+## Version 1.0.0
+
+- JPEG à 88 % de qualité pour les fiches et les feuilles de butin, y compris via le partage natif ; PDF conservé.
+- Rareté affichée une seule fois lorsqu’elle sert également de libellé de palier. Les états distincts des Vestiges sont conservés.
+- Fiches de hauteur adaptative, sous-titres, listes et tableaux reconstitués à l’affichage et dans les exports.
+- Navigation inférieure, panneaux de filtres indépendants, interface pour iPad paysage et iPhone.
+- Illustrations génériques spectrales et cadres de rareté, remplacement local et recadrage carré avec zoom.
+- Noms masquables individuellement dans le coffre et les exports ; le MJ garde accès aux véritables noms. Les Vestiges et objets évolutifs restent exclus des tirages.
 
 ## Installation et confidentialité
-Servir ce dossier sur HTTPS (ou localhost). Sur Safari iOS/iPadOS utiliser Partager > Sur l'écran d'accueil. Après premier chargement, le service worker met en cache les ressources publiques. Les données importées, les modifications et les images personnalisées sont conservées dans IndexedDB sur cet appareil. Sauvegarder régulièrement en JSON avant de changer d'appareil.
 
-Le dépôt public contient uniquement les objets fictifs de démonstration et les illustrations génériques originales. Importer localement le JSON privé `Gilmore-Butin.json` pour accéder au catalogue personnel. Ne jamais déposer les descriptions des ouvrages dans ce dépôt public.
+Servir le dossier `dist` sur HTTPS (ou localhost). Sur Safari iOS/iPadOS utiliser Partager > Sur l’écran d’accueil. Le service worker met en cache les ressources après le premier chargement. Les données importées, les modifications et les images personnalisées sont conservées dans IndexedDB sur cet appareil. Sauvegarder régulièrement en JSON avant de changer d’appareil.
 
-Les objets évolutifs sont toujours exclus du générateur. L'export joueur ne révèle les propriétés que si un texte joueur est renseigné et activé.
+Le dépôt contient uniquement des objets fictifs de démonstration et des illustrations génériques originales. Importer localement `Gilmore-Catalogue-Prive.json` pour accéder au catalogue personnel. Ne jamais déposer les descriptions des ouvrages dans ce dépôt.
 
-## V0.4.0 — encadrements et icônes
-Neuf encadrements rectangulaires de rareté, de l’acier sobre aux filigranes d’or et aux reliquaires pourpres. Symboles originaux dessinés pour les actions, catégories et la navigation. Encadrements harmonisés avec les exports PNG/PDF. Le stockage IndexedDB et les règles de butin restent inchangés.
-
-## V0.5.0 — Galerie peinte
-Neuf cadres carrés peints (PNG avec alpha), 45 pictogrammes PNG originaux, nouvel emblème PWA, huit décors de salles et quatre textures de papier. Les thèmes de butin illustrés restent actifs. Les mêmes cadres carrés sont utilisés dans les exports PNG/PDF. Stockage local et catalogue privé inchangés.
-
-## V0.6.0 — objets de cristal
-Neuf cadres carrés fins peints, 80 illustrations de cristal spectral sur fond transparent (teinte calculée selon la rareté), rayonnages en bois et velours, cadrage mobile des deux frères. Fiches exportées avec vignette haute à droite et texte du catalogue visible par défaut, masquable indépendamment. Les notes personnelles du MJ restent privées.
+Le texte du catalogue est visible par défaut dans la carte d’objet, sauf si l’option de masquage est activée. Les notes personnelles du MJ ne sont pas exportées.
