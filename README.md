@@ -1,6 +1,10 @@
-# Les Glorieuses Galeries de Gilmore — v1.1.0
+# Les Glorieuses Galeries de Gilmore — v1.1.1
 
 Catalogue privé d’objets magiques, générateur de butin pondéré D&D 5e, registre des groupes et atelier d’export JPEG/PDF.
+
+## Version 1.1.1
+
+- Double halo lumineux discret selon la rareté des glyphes, dans le catalogue, les fiches, le coffre et les exports ; accent doré sur les rayonnages. Les images personnalisées ne sont pas modifiées.
 
 ## Version 1.1.0
 
