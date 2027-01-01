@@ -1,6 +1,10 @@
-# Les Glorieuses Galeries de Gilmore — v1.0.2
+# Les Glorieuses Galeries de Gilmore — v1.1.0
 
 Catalogue privé d’objets magiques, générateur de butin pondéré D&D 5e, registre des groupes et atelier d’export JPEG/PDF.
+
+## Version 1.1.0
+
+- Nouvelle collection de glyphes d’énergie originaux inspirés de la direction artistique d’Arkanum, colorés par rareté. Nouveau logo de coffre étoilé. Les cadres et les illustrations personnalisées sont conservés. Les glyphes sont mis en cache hors ligne.
 
 ## Version 1.0.2
 
