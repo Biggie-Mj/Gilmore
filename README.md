@@ -1,6 +1,10 @@
-# Les Glorieuses Galeries de Gilmore — v1.1.1
+# Les Glorieuses Galeries de Gilmore — v1.1.2
 
 Catalogue privé d’objets magiques, générateur de butin pondéré D&D 5e, registre des groupes et atelier d’export JPEG/PDF.
+
+## Version 1.1.2
+
+- Export des Vestiges jusqu'au palier maximal sélectionné : texte cumulatif, rareté du stade atteint, aperçu et possibilité d'ajuster le texte joueur sans modifier la fiche MJ. Si le découpage ne peut pas être établi (notamment certaines progressions par runes ou fragments), le MJ renseigne le texte autorisé avant tout export. Les Vestiges restent exclus du coffre et du loot.
 
 ## Version 1.1.1
 
